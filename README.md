@@ -1,4 +1,4 @@
-# Database Coolie
+# Database Workshop (DB Coolie)
 
 **Author:** Dhinakar  <img src="https://custom-icon-badges.demolab.com/badge/Veiyon-red.svg?logo=veiyon&logoColor=white&style=flat-square&label=Karan&labelColor=%23555555" width="50" height="50%"><br> 
 **Team:** Techscription <a href="https://techscription.com/"> <img alt="Static Badge" src="https://custom-icon-badges.demolab.com/badge/Techscription-red.svg?logo=techscription&logoColor=white&style=flat-square&label=Team&labelColor=%235D5D5D" width="50" height="50%"> </a>
@@ -29,6 +29,9 @@
   - Table names are fetched from the database dynamically.  
   - Easy-to-use dropdowns for selecting tables.  
 
+- **Xampp Mechanic Repairing DB Erros**  
+  - Sortout the "MySQL Unexpectedly shutdown" Error with one click.
+
 - **Custom Branding**  
   - Supports custom logo (`logo.png`) in GUI.  
   - Custom favicon (`icon.ico`) for the executable.  
@@ -49,3 +52,4 @@ Install dependencies with:
 
 ```bash
 pip install mysql-connector-python pyinstaller
+
